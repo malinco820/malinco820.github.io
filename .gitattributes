@@ -1,0 +1,22 @@
+# 统一使用 LF 换行，避免 Windows / GitHub Actions 之间因换行符产生整文件 diff
+* text=auto eol=lf
+
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.styl text eol=lf
+*.ejs text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary

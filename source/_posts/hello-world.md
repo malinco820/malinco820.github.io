@@ -3,12 +3,11 @@ title: 你好，世界 —— 博客开张了
 date: 2026-12-30 11:30:00
 tags:
   - 随笔
-  - Hexo
 categories:
-  - 生活
+  - ["生活"]
 description: 第一篇文章：记录这个小站的诞生，也记录此刻的心情。
-cover: /images/covers/hello-world.svg
-thumbnail: /images/covers/hello-world-thumb.svg
+cover:
+thumbnail:
 ---
 
 这里是菀墨 malinco 的小站，今天正式开张了。
@@ -17,8 +16,11 @@ thumbnail: /images/covers/hello-world-thumb.svg
 
 ## 为什么想写博客
 
-一直觉得，学过的东西如果不写下来，过不了多久就会忘得一干二净。
-搭一个属于自己的小站，把这些零散的想法收拢起来，既是整理，也是督促。
+一直觉得，学过的东西如果不写下来，过不了多久就会忘得一干二净。有这个想法也已经很久了。
+
+今日显示看到一篇笔记介绍了多个搭建网站的方案，起初想买个云服务器，调研各大平台对比了下，最终决定还是先弄个免费的试用着吧。毕竟我只是想要做个个人的日常记录小栈，记录记录心情或者学习。之前记录点东西总是东一榔头西一棒槌，多个网站平台换着写，没有形成系统的整合，容易忘。搭一个属于自己的小站，把这些零散的想法收拢起来，既是整理，也是督促。
+
+选择icarus平台，可能跟喜欢博客园的界面有关，喜欢那个热力图形式的登录记录，后期还想改成日历形式。
 
 这里大概会写三类内容：
 
@@ -30,11 +32,11 @@ thumbnail: /images/covers/hello-world-thumb.svg
 
 技术栈很朴素：
 
-| 组成 | 选型 |
-| --- | --- |
-| 博客框架 | Hexo |
-| 主题 | Icarus |
-| 托管 | GitHub Pages |
+| 组成     | 选型           |
+| -------- | -------------- |
+| 博客框架 | Hexo           |
+| 主题     | Icarus         |
+| 托管     | GitHub Pages   |
 | 自动部署 | GitHub Actions |
 
 写作流程也很简单：在 `source/_posts/` 下新建一个 Markdown 文件，提交并推送到 GitHub，剩下的构建和发布交给 Actions 完成。

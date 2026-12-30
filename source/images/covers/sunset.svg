@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="落日峡谷与赤色河流">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25093A"/>
+      <stop offset="32%" stop-color="#6A1D61"/>
+      <stop offset="62%" stop-color="#C63E68"/>
+      <stop offset="84%" stop-color="#F58C5B"/>
+      <stop offset="100%" stop-color="#FFD18C"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#FFF5CE"/>
+      <stop offset="55%" stop-color="#FFC169"/>
+      <stop offset="100%" stop-color="#FF7C5C"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFD9A0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE0A8"/>
+      <stop offset="30%" stop-color="#FF9A6E"/>
+      <stop offset="66%" stop-color="#D2466E"/>
+      <stop offset="100%" stop-color="#4E1456"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 天空 -->
+  <rect width="1050" height="280" fill="url(#sky)"/>
+
+  <!-- 晚霞 -->
+  <g opacity="0.3">
+    <rect x="120" y="92" width="260" height="10" rx="5" fill="#FF9DB0"/>
+    <rect x="640" y="70" width="220" height="9" rx="4.5" fill="#FF9DB0" opacity="0.8"/>
+    <rect x="380" y="136" width="170" height="8" rx="4" fill="#FFB58A"/>
+    <rect x="760" y="150" width="190" height="8" rx="4" fill="#FFB58A" opacity="0.8"/>
+    <rect x="40" y="164" width="150" height="7" rx="3.5" fill="#FFC59A" opacity="0.7"/>
+  </g>
+
+  <!-- 落日 -->
+  <circle cx="525" cy="214" r="190" fill="url(#sunGlow)"/>
+  <circle cx="525" cy="212" r="86" fill="url(#sun)"/>
+
+  <!-- 远处山影 -->
+  <path d="M310 280 L410 246 L470 258 L525 240 L580 258 L648 246 L740 280 Z" fill="#74205F"/>
+
+  <!-- 左侧台地 -->
+  <path d="M0 280 L0 208 L70 208 L96 194 L152 194 L178 212 L240 212 L266 236 L334 236 L368 280 Z" fill="#7E2768"/>
+  <!-- 右侧台地 -->
+  <path d="M690 280 L728 222 L800 218 L826 196 L900 194 L930 212 L988 210 L1010 194 L1050 196 L1050 280 Z" fill="#7E2768"/>
+
+  <!-- 峡谷中景 -->
+  <path d="M0 280 L0 238 L60 232 L112 250 L192 246 L252 268 L310 280 Z" fill="#4E1656"/>
+  <path d="M750 280 L818 262 L900 248 L960 250 L1010 232 L1050 236 L1050 280 Z" fill="#4E1656"/>
+
+  <!-- 河流 -->
+  <path d="M436 280 L612 280 L726 332 L870 450 L184 450 L358 332 Z" fill="url(#river)"/>
+
+  <!-- 阳光倒影 -->
+  <ellipse cx="525" cy="292" rx="72" ry="8" fill="#FFF2C6" opacity="0.6"/>
+  <rect x="470" y="310" width="110" height="3.5" rx="1.75" fill="#FFEBBE" opacity="0.55"/>
+  <rect x="452" y="326" width="146" height="3.5" rx="1.75" fill="#FFE0A8" opacity="0.45"/>
+  <rect x="440" y="344" width="170" height="4" rx="2" fill="#FFD49A" opacity="0.35"/>
+  <rect x="478" y="366" width="94" height="3" rx="1.5" fill="#FFE8B8" opacity="0.3"/>
+  <rect x="462" y="388" width="128" height="3" rx="1.5" fill="#FFE8B8" opacity="0.22"/>
+
+  <!-- 近景河岸 -->
+  <path d="M0 450 L0 378 L84 370 L172 386 L262 374 L332 398 L392 450 Z" fill="#260B32"/>
+  <path d="M1050 450 L1050 372 L968 364 L890 382 L820 374 L752 398 L700 450 Z" fill="#260B32"/>
+
+  <!-- 河岸松影 -->
+  <g fill="#1A0724">
+    <polygon points="34,372 60,304 86,372"/>
+    <polygon points="96,374 122,300 148,374"/>
+    <polygon points="152,378 172,326 192,378"/>
+    <polygon points="886,376 912,308 938,376"/>
+    <polygon points="944,380 968,324 992,380"/>
+    <polygon points="996,372 1022,312 1048,372"/>
+  </g>
+</svg>

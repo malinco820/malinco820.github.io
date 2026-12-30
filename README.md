@@ -27,7 +27,11 @@
 │   ├── _posts/                   # 文章（Markdown）
 │   ├── about/                    # 关于页
 │   ├── 404.md                    # 404 页面（生成 public/404.html）
-│   └── images/                   # 站点图片（头像、favicon 等）
+│   └── images/                   # 站点图片
+│       ├── avatar.svg            # 头像（个人资料卡）
+│       ├── favicon.svg           # 站点图标
+│       ├── logo.svg / logo-dark.svg   # 导航栏字标（浅色 / 深色）
+│       └── covers/               # 文章封面（7:3）与缩略图（1:1）
 ├── _config.yml                   # Hexo 站点主配置
 ├── _config.icarus.yml            # Icarus 主题配置（外观、导航、侧栏组件、页脚等）
 ├── _config.post.yml              # Icarus 文章页配置（对所有文章生效，如 toc）
@@ -79,19 +83,27 @@ tags:
 categories:
   - 分类名
 description: 一句话摘要，会用于 SEO 描述
+cover: /images/covers/forest.svg         # 可选：首页文章卡片封面（7:3 横幅）
+thumbnail: /images/covers/forest-thumb.svg  # 可选：右栏「最新文章」方形缩略图
 ---
 ```
 
 正文直接使用 Markdown。几个小约定：
 
 - 首页默认展示全文，在正文想截断的位置加一行 `<!-- more -->`，首页就只显示前半部分与「阅读更多」；
+- 首页文章卡片的大图由 front-matter 的 `cover` 指定，右栏「最新文章」的小图由 `thumbnail` 指定，两者都可省略（省略则不显示图片）；图片统一放 `source/images/covers/`；
+- 站点自带三套配色封面（每套含 7:3 封面与 1:1 缩略图）：紫夜群山 `hello-world.svg` / `hello-world-thumb.svg`、落日峡谷 `sunset.svg` / `sunset-thumb.svg`、极光森林 `forest.svg` / `forest-thumb.svg`，可直接复用或替换成自己的图片（PNG/JPG 放进同一目录并在 front-matter 写路径即可）；
 - 文章内引用图片时，把图片放到 `source/images/` 下，然后写 `![描述](/images/图片名.png)`；
-- 单篇文章的 front-matter 可覆盖 `_config.post.yml` 的文章页设置，例如 `toc: false`、`cover: /images/xxx.png`、`comments: false`。
+- 单篇文章的 front-matter 可覆盖 `_config.post.yml` 的文章页设置，例如 `toc: false`、`comments: false`。
 
 ## 修改站点与主题
 
 - 站点标题、副标题、作者、网址等：改 `_config.yml`
-- 配色模式（light / dark / auto）、logo、导航栏菜单与图标、页脚、文章页样式（代码高亮、阅读时间、版权协议、过期提示）、侧栏组件、插件开关、CDN 源：改 `_config.icarus.yml`
+- 配色模式（light / dark / auto）、logo、导航栏菜单与图标、页脚、文章页样式（代码高亮、阅读时间、版权协议、过期提示）、插件开关、CDN 源：改 `_config.icarus.yml`
+- 侧栏布局（`widgets`，参考 Icarus 官方演示站）：
+  - 左栏：个人资料卡 `profile`（头像、简介、文章/分类/标签计数、关注按钮、社交图标）→ 链接 `links` → 分类 `categories`
+  - 右栏：目录 `toc`（仅文章页出现）→ 最新文章 `recent_posts` → 归档 `archives` → 标签 `tags` → GitHub 贡献日历 `github_calendar`
+- GitHub 贡献日历小组件在浏览器端请求 `github-contributions-api.jogruber.de` 拉取 `malinco820` 的贡献数据；若网络不可达会显示失败提示与跳转链接，不影响页面其余部分
 - 文章页通用设置（目录等）：改 `_config.post.yml`
 - 配置项含义与可选取值：参考 Icarus 官方文档 <https://ppoffice.github.io/hexo-theme-icarus/>，字段定义见 `node_modules/hexo-theme-icarus/include/schema/`
 - 评论默认关闭。想启用时推荐 Giscus（基于 GitHub Discussions）：开启仓库 Discussions 后到 <https://giscus.app> 获取 `repoId` 与 `categoryId`，填入 `_config.icarus.yml` 中被注释的 `comment` 段即可

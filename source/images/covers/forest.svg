@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="极光下的青绿群山">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#041A2B"/>
+      <stop offset="40%" stop-color="#0B3A50"/>
+      <stop offset="72%" stop-color="#146C74"/>
+      <stop offset="100%" stop-color="#6DD3AE"/>
+    </linearGradient>
+    <linearGradient id="auroraA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3CF0C0" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#4BF2C6" stop-opacity="0.85"/>
+      <stop offset="62%" stop-color="#7FF7B0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#9BFFC8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="auroraB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4AC8F0" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#4AC8F0" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#66E8D6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#66E8D6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="peakFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A8A93"/>
+      <stop offset="100%" stop-color="#0E3C4E"/>
+    </linearGradient>
+    <linearGradient id="peakMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10475A"/>
+      <stop offset="100%" stop-color="#072230"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7AD6C2"/>
+      <stop offset="24%" stop-color="#2E8C96"/>
+      <stop offset="65%" stop-color="#0B3245"/>
+      <stop offset="100%" stop-color="#03141F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 夜空 -->
+  <rect width="1050" height="288" fill="url(#sky)"/>
+
+  <!-- 极光 -->
+  <g filter="url(#blur)">
+    <path d="M-40 190 C140 70 300 150 470 96 C640 42 790 128 960 76 C1010 62 1050 70 1090 92 L1090 156 C980 130 900 168 780 176 C620 186 500 132 360 176 C240 214 120 178 -40 238 Z" fill="url(#auroraA)" opacity="0.6"/>
+    <path d="M80 214 C230 130 380 190 520 142 C670 92 800 162 1010 116 L1020 150 C860 190 720 130 580 176 C440 222 300 172 120 238 Z" fill="url(#auroraB)" opacity="0.55"/>
+  </g>
+
+  <!-- 星星 -->
+  <g fill="#E9FFFA">
+    <circle cx="58" cy="42" r="1.5" opacity="0.8"/>
+    <circle cx="148" cy="86" r="1.1" opacity="0.55"/>
+    <circle cx="238" cy="36" r="1.7" opacity="0.8"/>
+    <circle cx="326" cy="100" r="1.1" opacity="0.5"/>
+    <circle cx="470" cy="52" r="1.4" opacity="0.7"/>
+    <circle cx="602" cy="108" r="1.1" opacity="0.5"/>
+    <circle cx="720" cy="44" r="1.6" opacity="0.8"/>
+    <circle cx="838" cy="98" r="1.2" opacity="0.55"/>
+    <circle cx="934" cy="40" r="1.5" opacity="0.75"/>
+    <circle cx="1006" cy="104" r="1.1" opacity="0.5"/>
+  </g>
+
+  <!-- 月牙 -->
+  <circle cx="168" cy="92" r="44" fill="#CFFAF0" opacity="0.12"/>
+  <circle cx="168" cy="92" r="20" fill="#EAFFF8"/>
+
+  <!-- 远山 -->
+  <path d="M0 288 L0 242 L110 192 L204 236 L318 146 L410 226 L520 184 L636 240 L752 172 L864 234 L964 196 L1050 232 L1050 288 Z" fill="url(#peakFar)" opacity="0.95"/>
+  <g fill="#DBF8F0" opacity="0.9">
+    <polygon points="318,146 344,180 331,173 323,184 312,171 303,180 292,178"/>
+    <polygon points="752,172 776,202 763,196 755,206 745,194 737,202 728,202"/>
+    <polygon points="110,192 130,215 119,211 112,219 103,209 94,211"/>
+  </g>
+
+  <!-- 中景山脊 -->
+  <path d="M0 288 L0 264 L92 234 L206 260 L332 214 L462 260 L560 228 L688 262 L812 220 L926 260 L1008 240 L1050 252 L1050 288 Z" fill="url(#peakMid)"/>
+  <g fill="#BFF2E6" opacity="0.8">
+    <polygon points="332,214 354,240 342,235 335,244 326,233 318,238 310,240"/>
+    <polygon points="812,220 835,244 823,240 816,248 807,238 799,243 790,244"/>
+  </g>
+
+  <!-- 近岸 -->
+  <path d="M0 288 L0 274 L74 262 L164 276 L262 264 L362 278 L472 266 L592 278 L702 264 L822 276 L932 262 L1012 274 L1050 266 L1050 288 Z" fill="#061C2A"/>
+
+  <!-- 湖面 -->
+  <rect y="288" width="1050" height="162" fill="url(#lake)"/>
+  <rect y="288" width="1050" height="34" fill="#06202E" opacity="0.35"/>
+
+  <!-- 极光倒影 -->
+  <g opacity="0.28">
+    <ellipse cx="330" cy="312" rx="150" ry="8" fill="#6FF5CE"/>
+    <ellipse cx="720" cy="308" rx="140" ry="7" fill="#6FE8D8"/>
+    <rect x="230" y="330" width="180" height="3" rx="1.5" fill="#7DF2CE"/>
+    <rect x="620" y="336" width="160" height="3" rx="1.5" fill="#7DE8E0"/>
+  </g>
+
+  <!-- 月光倒影 -->
+  <ellipse cx="168" cy="306" rx="42" ry="6" fill="#EAFFF8" opacity="0.4"/>
+  <rect x="140" y="320" width="56" height="2.5" rx="1.25" fill="#EAFFF8" opacity="0.3"/>
+  <rect x="150" y="334" width="36" height="2.5" rx="1.25" fill="#EAFFF8" opacity="0.22"/>
+
+  <!-- 湖面微光 -->
+  <g stroke="#A9EBDD" stroke-width="1.5" stroke-linecap="round" opacity="0.28">
+    <line x1="360" y1="356" x2="440" y2="356"/>
+    <line x1="520" y1="386" x2="600" y2="386"/>
+    <line x1="780" y1="372" x2="850" y2="372"/>
+    <line x1="260" y1="408" x2="330" y2="408"/>
+  </g>
+
+  <!-- 远处松林 -->
+  <g fill="#0B2B3A">
+    <polygon points="330,288 346,248 362,288"/>
+    <polygon points="360,288 372,260 384,288"/>
+    <polygon points="480,288 496,246 512,288"/>
+    <polygon points="690,288 704,252 718,288"/>
+    <polygon points="880,288 896,250 912,288"/>
+    <polygon points="908,288 920,262 932,288"/>
+  </g>
+
+  <!-- 前景松树 -->
+  <g fill="#082230">
+    <polygon points="86,450 122,340 158,450"/>
+    <polygon points="146,450 174,378 202,450"/>
+    <polygon points="952,450 986,344 1020,450"/>
+    <polygon points="1002,450 1034,372 1066,450"/>
+  </g>
+  <g fill="#03151F">
+    <polygon points="-22,450 14,350 50,450"/>
+    <polygon points="24,450 66,316 108,450"/>
+    <polygon points="896,450 932,330 968,450"/>
+  </g>
+  <rect y="442" width="1050" height="8" fill="#03151F"/>
+</svg>

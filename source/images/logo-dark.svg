@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="菀墨 malinco">
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9B8CFF"/>
+      <stop offset="55%" stop-color="#7E66E8"/>
+      <stop offset="100%" stop-color="#4A37B5"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="10" fill="url(#badge)"/>
+  <text x="20" y="21" text-anchor="middle" dominant-baseline="central"
+        font-family="'STKaiti', 'KaiTi', 'Songti SC', 'Noto Serif SC', 'SimSun', serif"
+        font-size="23" font-weight="600" fill="#FFFFFF">墨</text>
+  <text x="48" y="21" dominant-baseline="central"
+        font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', 'Helvetica Neue', Arial, sans-serif"
+        font-size="20" font-weight="700" fill="#F3F0FF" letter-spacing="0.5">菀墨<tspan font-size="18" font-weight="600" fill="#BFB0FF" letter-spacing="0.2"> malinco</tspan></text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" preserveAspectRatio="xMidYMid slice" role="img" aria-label="落日峡谷">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B0B3F"/>
+      <stop offset="36%" stop-color="#772266"/>
+      <stop offset="68%" stop-color="#D24A6C"/>
+      <stop offset="100%" stop-color="#FFC57E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0%" stop-color="#FFF5CE"/>
+      <stop offset="55%" stop-color="#FFC169"/>
+      <stop offset="100%" stop-color="#FF7C5C"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFD9A0" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE0A8"/>
+      <stop offset="45%" stop-color="#F18A6C"/>
+      <stop offset="100%" stop-color="#5A175C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#sky)"/>
+  <circle cx="128" cy="128" r="86" fill="url(#glow)"/>
+  <circle cx="128" cy="124" r="42" fill="url(#sun)"/>
+
+  <path d="M0 170 L0 122 L42 120 L62 106 L96 106 L114 124 L152 124 L172 144 L208 144 L232 168 Z" fill="#7E2768" opacity="0.9"/>
+  <path d="M128 170 L170 150 L206 144 L232 132 L256 134 L256 170 Z" fill="#6A1F62" opacity="0.9"/>
+
+  <path d="M0 170 L0 146 L44 142 L86 156 L120 170 Z" fill="#4E1656"/>
+  <path d="M256 170 L256 144 L214 148 L180 162 L152 170 Z" fill="#4E1656"/>
+
+  <path d="M100 170 L156 170 L206 212 L236 256 L44 256 L78 212 Z" fill="url(#river)"/>
+  <ellipse cx="128" cy="180" rx="30" ry="4" fill="#FFF2C6" opacity="0.6"/>
+  <rect x="104" y="196" width="50" height="2.5" rx="1.25" fill="#FFEBBE" opacity="0.5"/>
+  <rect x="96" y="212" width="66" height="2.5" rx="1.25" fill="#FFE0A8" opacity="0.38"/>
+
+  <path d="M0 256 L0 214 L50 208 L98 224 L118 256 Z" fill="#260B32"/>
+  <path d="M256 256 L256 210 L206 204 L160 220 L142 256 Z" fill="#260B32"/>
+  <g fill="#160620">
+    <polygon points="10,212 26,168 42,212"/>
+    <polygon points="44,218 58,180 72,218"/>
+    <polygon points="186,216 200,174 214,216"/>
+    <polygon points="218,210 234,166 250,210"/>
+  </g>
+</svg>

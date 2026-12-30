@@ -12,8 +12,9 @@ variant: default
 appearance: auto
 
 # ---------- 品牌标识 ----------
-logo: /images/avatar.svg
-logo_dark: /images/avatar.svg
+# 导航栏使用「徽标 + 站名」的横向字标，深浅色各一份
+logo: /images/logo.svg
+logo_dark: /images/logo-dark.svg
 
 head:
   favicon: /images/favicon.svg
@@ -141,8 +142,11 @@ sidebar:
   right:
     sticky: true
 
-# ---------- 小组件 ----------
+# ---------- 小组件（按 Icarus 官方演示站布局） ----------
+# 左栏：个人资料卡 → 链接 → 分类
+# 右栏：目录（仅文章页显示）→ 最新文章 → 归档 → 标签 → GitHub 贡献日历
 widgets:
+  # ===== 左栏 =====
   - position: left
     type: profile
     author: 菀墨 malinco
@@ -168,21 +172,38 @@ widgets:
   - position: left
     type: categories
     amount: null
-    order_by: null
-    order: null
-    depth: null
-    show_current: null
-    show_count: true
-  - position: left
-    type: tags
     order_by: name
-    amount: null
+    order: 1
+    depth: null
+    show_current: true
     show_count: true
+
+  # ===== 右栏 =====
   - position: right
     type: toc
     index: true
     collapsed: false
     depth: 3
+  - position: right
+    type: recent_posts
+    limit: 5
+  - position: right
+    type: archives
+    amount: 8
+    group_by: monthly
+    order: -1
+    format: MMMM YYYY
+    show_count: true
+  - position: right
+    type: tags
+    order_by: name
+    amount: null
+    show_count: true
+  - position: right
+    type: github_calendar
+    username: malinco820
+    title: GitHub 贡献
+    color: null
 
 # ---------- 功能插件 ----------
 plugins:

@@ -7,6 +7,8 @@ tags:
 categories:
   - 生活
 description: 第一篇文章：记录这个小站的诞生，也记录此刻的心情。
+cover: /images/covers/hello-world.svg
+thumbnail: /images/covers/hello-world-thumb.svg
 ---
 
 这里是菀墨 malinco 的小站，今天正式开张了。

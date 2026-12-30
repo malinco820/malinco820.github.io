@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" preserveAspectRatio="xMidYMid slice" role="img" aria-label="紫夜群山与圆月">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#150F3D"/>
+      <stop offset="45%" stop-color="#3A2B86"/>
+      <stop offset="78%" stop-color="#8A6CD4"/>
+      <stop offset="100%" stop-color="#E9A9D8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF1C9" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FFD9A0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="peakA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9C8CE4"/>
+      <stop offset="100%" stop-color="#463598"/>
+    </linearGradient>
+    <linearGradient id="peakB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#463399"/>
+      <stop offset="100%" stop-color="#1C1249"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B698E2"/>
+      <stop offset="45%" stop-color="#4E3C9E"/>
+      <stop offset="100%" stop-color="#100A36"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#sky)"/>
+
+  <g fill="#FFFFFF">
+    <circle cx="28" cy="30" r="1.4" opacity="0.8"/>
+    <circle cx="72" cy="52" r="1" opacity="0.55"/>
+    <circle cx="118" cy="26" r="1.5" opacity="0.8"/>
+    <circle cx="160" cy="60" r="1" opacity="0.5"/>
+    <circle cx="206" cy="34" r="1.3" opacity="0.7"/>
+    <circle cx="228" cy="76" r="1" opacity="0.5"/>
+    <circle cx="46" cy="74" r="1" opacity="0.5"/>
+  </g>
+
+  <circle cx="176" cy="72" r="62" fill="url(#glow)"/>
+  <circle cx="176" cy="72" r="20" fill="#FFF4D6"/>
+
+  <path d="M0 168 L0 132 L44 100 L82 134 L122 74 L164 132 L204 96 L256 140 L256 168 Z" fill="url(#peakA)"/>
+  <g fill="#EFEAFF" opacity="0.92">
+    <polygon points="122,74 138,98 130,94 124,102 117,92 110,98 102,98"/>
+    <polygon points="204,96 218,114 209,111 204,117 198,109 191,111"/>
+  </g>
+
+  <path d="M0 168 L0 148 L50 124 L104 148 L150 118 L206 148 L256 128 L256 168 Z" fill="url(#peakB)"/>
+
+  <rect y="168" width="256" height="88" fill="url(#lake)"/>
+  <rect y="168" width="256" height="22" fill="#221754" opacity="0.35"/>
+  <ellipse cx="176" cy="184" rx="50" ry="5" fill="#FFE9BE" opacity="0.4"/>
+  <rect x="136" y="194" width="80" height="2" rx="1" fill="#FFE9BE" opacity="0.32"/>
+  <rect x="148" y="204" width="56" height="2" rx="1" fill="#FFE9BE" opacity="0.24"/>
+
+  <g fill="#0B0724">
+    <polygon points="-6,256 22,176 50,256"/>
+    <polygon points="30,256 58,154 86,256"/>
+    <polygon points="196,256 220,176 244,256"/>
+    <polygon points="228,256 250,190 272,256"/>
+  </g>
+  <rect y="250" width="256" height="6" fill="#0B0724"/>
+</svg>

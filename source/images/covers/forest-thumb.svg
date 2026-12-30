@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" preserveAspectRatio="xMidYMid slice" role="img" aria-label="极光下的青绿群山">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#041A2B"/>
+      <stop offset="45%" stop-color="#0C4054"/>
+      <stop offset="76%" stop-color="#1C8587"/>
+      <stop offset="100%" stop-color="#8FE3BC"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3CF0C0" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#5CF5CC" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#8CFFBE" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8CFFBE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <linearGradient id="peakA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A8A93"/>
+      <stop offset="100%" stop-color="#0C3546"/>
+    </linearGradient>
+    <linearGradient id="peakB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F4254"/>
+      <stop offset="100%" stop-color="#061E2C"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7AD6C2"/>
+      <stop offset="45%" stop-color="#1E6E7C"/>
+      <stop offset="100%" stop-color="#041926"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#sky)"/>
+
+  <g filter="url(#blur)">
+    <path d="M-20 106 C50 40 130 92 196 52 C222 36 250 44 276 60 L276 96 C220 82 176 104 120 110 C70 114 30 98 -20 128 Z" fill="url(#aurora)" opacity="0.65"/>
+  </g>
+
+  <g fill="#E9FFFA">
+    <circle cx="26" cy="28" r="1.3" opacity="0.8"/>
+    <circle cx="84" cy="46" r="1" opacity="0.55"/>
+    <circle cx="142" cy="22" r="1.4" opacity="0.75"/>
+    <circle cx="206" cy="40" r="1.1" opacity="0.55"/>
+    <circle cx="236" cy="72" r="1" opacity="0.5"/>
+  </g>
+
+  <circle cx="58" cy="60" r="30" fill="#CFFAF0" opacity="0.12"/>
+  <circle cx="58" cy="60" r="13" fill="#EAFFF8"/>
+
+  <path d="M0 168 L0 132 L52 100 L96 134 L148 84 L192 134 L232 106 L256 126 L256 168 Z" fill="url(#peakA)"/>
+  <g fill="#DBF8F0" opacity="0.9">
+    <polygon points="148,84 164,108 155,103 149,112 141,101 134,108 126,108"/>
+    <polygon points="52,100 64,116 57,113 52,119 46,110 40,112"/>
+  </g>
+
+  <path d="M0 168 L0 148 L54 126 L110 148 L156 122 L212 148 L256 130 L256 168 Z" fill="url(#peakB)"/>
+
+  <rect y="168" width="256" height="88" fill="url(#lake)"/>
+  <rect y="168" width="256" height="20" fill="#06202E" opacity="0.35"/>
+  <ellipse cx="58" cy="184" rx="34" ry="4.5" fill="#EAFFF8" opacity="0.4"/>
+  <ellipse cx="170" cy="182" rx="60" ry="4.5" fill="#6FF5CE" opacity="0.28"/>
+  <rect x="42" y="196" width="34" height="2" rx="1" fill="#EAFFF8" opacity="0.3"/>
+  <rect x="120" y="198" width="70" height="2" rx="1" fill="#7DF2CE" opacity="0.25"/>
+
+  <g fill="#03151F">
+    <polygon points="-6,256 22,176 50,256"/>
+    <polygon points="30,256 58,152 86,256"/>
+    <polygon points="196,256 220,176 244,256"/>
+    <polygon points="228,256 250,192 272,256"/>
+  </g>
+  <rect y="250" width="256" height="6" fill="#03151F"/>
+</svg>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="紫夜群山与湖面">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140E3A"/>
+      <stop offset="42%" stop-color="#33257A"/>
+      <stop offset="74%" stop-color="#7B5FC7"/>
+      <stop offset="100%" stop-color="#E2A6D8"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF1C9" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#FFD9A0" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="peakFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A8AE2"/>
+      <stop offset="100%" stop-color="#4B3A9C"/>
+    </linearGradient>
+    <linearGradient id="peakMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4C3A9E"/>
+      <stop offset="100%" stop-color="#221750"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D3B4EC"/>
+      <stop offset="22%" stop-color="#8B70D0"/>
+      <stop offset="62%" stop-color="#2A1E68"/>
+      <stop offset="100%" stop-color="#0D0830"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 天空 -->
+  <rect width="1050" height="286" fill="url(#sky)"/>
+
+  <!-- 星星 -->
+  <g fill="#FFFFFF">
+    <circle cx="64" cy="46" r="1.6" opacity="0.85"/>
+    <circle cx="142" cy="88" r="1.2" opacity="0.6"/>
+    <circle cx="214" cy="40" r="1.8" opacity="0.8"/>
+    <circle cx="286" cy="104" r="1.1" opacity="0.55"/>
+    <circle cx="352" cy="58" r="1.5" opacity="0.75"/>
+    <circle cx="430" cy="94" r="1.2" opacity="0.5"/>
+    <circle cx="498" cy="42" r="1.9" opacity="0.85"/>
+    <circle cx="566" cy="112" r="1.1" opacity="0.5"/>
+    <circle cx="630" cy="66" r="1.5" opacity="0.7"/>
+    <circle cx="688" cy="36" r="1.2" opacity="0.6"/>
+    <circle cx="900" cy="54" r="1.7" opacity="0.8"/>
+    <circle cx="952" cy="112" r="1.2" opacity="0.5"/>
+    <circle cx="1002" cy="66" r="1.5" opacity="0.7"/>
+    <circle cx="870" cy="132" r="1.1" opacity="0.45"/>
+  </g>
+
+  <!-- 月亮 -->
+  <circle cx="790" cy="106" r="112" fill="url(#moonGlow)"/>
+  <circle cx="790" cy="106" r="32" fill="#FFF4D6"/>
+
+  <!-- 远山 -->
+  <path d="M0 286 L0 240 L120 190 L215 232 L300 136 L392 222 L500 176 L612 234 L740 166 L860 230 L950 192 L1050 228 L1050 286 Z" fill="url(#peakFar)" opacity="0.92"/>
+  <g fill="#EFEAFF" opacity="0.92">
+    <polygon points="300,136 326,170 314,164 306,175 295,162 287,172 276,170"/>
+    <polygon points="740,166 763,195 751,190 743,199 734,187 726,196 719,195"/>
+    <polygon points="120,190 140,213 129,209 122,217 113,207 104,209"/>
+    <polygon points="950,192 966,212 956,209 950,216 943,208 935,209"/>
+  </g>
+
+  <!-- 中景山脊 -->
+  <path d="M0 286 L0 262 L95 230 L210 258 L330 210 L462 258 L558 224 L686 260 L812 216 L928 258 L1010 236 L1050 250 L1050 286 Z" fill="url(#peakMid)"/>
+  <g fill="#E4DCFF" opacity="0.85">
+    <polygon points="330,210 352,237 340,232 333,241 324,230 316,236 308,237"/>
+    <polygon points="812,216 835,241 823,236 816,245 807,234 799,240 790,241"/>
+    <polygon points="558,224 576,246 566,242 560,249 552,240 545,244 538,246"/>
+  </g>
+
+  <!-- 近岸暗坡 -->
+  <path d="M0 286 L0 272 L70 260 L160 274 L260 262 L360 276 L470 264 L590 276 L700 262 L820 274 L930 260 L1010 272 L1050 264 L1050 286 Z" fill="#1B1248"/>
+
+  <!-- 湖面 -->
+  <rect y="286" width="1050" height="164" fill="url(#lake)"/>
+  <rect y="286" width="1050" height="36" fill="#231856" opacity="0.35"/>
+
+  <!-- 月光倒影 -->
+  <ellipse cx="790" cy="314" rx="88" ry="9" fill="#FFE9BE" opacity="0.42"/>
+  <rect x="724" y="328" width="132" height="3" rx="1.5" fill="#FFE9BE" opacity="0.34"/>
+  <rect x="742" y="341" width="96" height="3" rx="1.5" fill="#FFE9BE" opacity="0.27"/>
+  <rect x="756" y="354" width="68" height="2.5" rx="1.25" fill="#FFE9BE" opacity="0.2"/>
+  <rect x="764" y="367" width="52" height="2.5" rx="1.25" fill="#FFE9BE" opacity="0.15"/>
+
+  <!-- 湖面微光 -->
+  <g stroke="#CBB5F0" stroke-width="1.5" stroke-linecap="round" opacity="0.3">
+    <line x1="120" y1="330" x2="210" y2="330"/>
+    <line x1="300" y1="356" x2="380" y2="356"/>
+    <line x1="180" y1="392" x2="250" y2="392"/>
+    <line x1="900" y1="398" x2="980" y2="398"/>
+    <line x1="620" y1="380" x2="690" y2="380"/>
+  </g>
+
+  <!-- 远处松林剪影 -->
+  <g fill="#1E1550">
+    <polygon points="300,286 316,246 332,286"/>
+    <polygon points="330,286 342,258 354,286"/>
+    <polygon points="450,286 466,244 482,286"/>
+    <polygon points="478,286 490,256 502,286"/>
+    <polygon points="640,286 654,250 668,286"/>
+    <polygon points="666,286 678,260 690,286"/>
+    <polygon points="880,286 896,248 912,286"/>
+  </g>
+
+  <!-- 前景松树 -->
+  <g fill="#171043">
+    <polygon points="82,450 118,342 154,450"/>
+    <polygon points="140,450 168,378 196,450"/>
+    <polygon points="958,450 990,348 1022,450"/>
+    <polygon points="1006,450 1036,372 1066,450"/>
+  </g>
+  <g fill="#0B0724">
+    <polygon points="-24,450 12,352 48,450"/>
+    <polygon points="20,450 62,318 104,450"/>
+    <polygon points="900,450 936,332 972,450"/>
+  </g>
+  <rect y="442" width="1050" height="8" fill="#0B0724"/>
+</svg>

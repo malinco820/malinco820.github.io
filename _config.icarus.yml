@@ -17,7 +17,7 @@ logo: /images/logo.svg
 logo_dark: /images/logo-dark.svg
 
 head:
-  favicon: /images/favicon.svg
+  favicon: /images/favicon.png
   manifest:
     name: null
     short_name: null
@@ -26,8 +26,8 @@ head:
     background_color: null
     display: standalone
     icons:
-      - src: ''
-        sizes: ''
+      - src: ""
+        sizes: ""
         type: null
   open_graph:
     title: null
@@ -72,7 +72,7 @@ navbar:
 # 左侧第一行由主题固定输出「© 年份 作者 Powered by Hexo & Icarus」，
 # 这里的 copyright 会作为第二行显示，适合放一句个人签名或备案号
 footer:
-  copyright: 用 Hexo 与 Icarus 搭建，慢慢写，慢慢记。
+  copyright:
   links:
     GitHub:
       icon: fab fa-github
@@ -152,7 +152,7 @@ widgets:
     author: 菀墨 malinco
     author_title: 写代码，也写生活。
     location: 中国
-    avatar: /images/avatar.svg
+    avatar: /images/avatar.jpg
     avatar_rounded: true
     gravatar: null
     follow_link: https://github.com/malinco820
@@ -189,7 +189,7 @@ widgets:
     limit: 5
   - position: right
     type: archives
-    amount: 8
+    amount: 4
     group_by: monthly
     order: -1
     format: MMMM YYYY
@@ -199,11 +199,11 @@ widgets:
     order_by: name
     amount: null
     show_count: true
-  - position: right
-    type: github_calendar
-    username: malinco820
-    title: GitHub 贡献
-    color: null
+  # - position: right
+  #   type: github_calendar
+  #   username: malinco820
+  #   title: GitHub 贡献
+  #   color: null
 
 # ---------- 功能插件 ----------
 plugins:
@@ -218,7 +218,7 @@ plugins:
     id: null
     web_id: null
   # 未启用任何追踪统计，无需 Cookie 提示弹窗（如以后接入统计，可在此添加 cookie_consent 配置）
-  gallery: true
+  gallery: false # 未使用文章内图库时，省掉 lightgallery 的 5 个外链文件
   google_analytics:
     tracking_id: null
   hotjar:
@@ -230,9 +230,9 @@ plugins:
     site_id: null
     disable_cookies: false
   outdated_browser: false
-  pjax: true
+  pjax: true # 建议保留：站内跳转不整页刷新，体验更顺
   prefetch: false
-  progressbar: true
+  progressbar: false # 关掉顶部加载进度条，减少等待感与 pace 请求
   statcounter:
     project: null
     security: null
@@ -246,7 +246,12 @@ plugins:
 
 # ---------- 资源提供方 ----------
 providers:
-  cdn: jsdelivr
+  # cdn: jsdelivr
+  # cdn_overrides: {}
+  # fontcdn: google
+  # iconcdn: fontawesome
+  cdn: loli # 或 cdnjs；也可用 cdn_overrides 单独指定某个包
   cdn_overrides: {}
-  fontcdn: google
-  iconcdn: fontawesome
+  fontcdn: loli # fonts.loli.net，替代 fonts.googleapis.com
+  iconcdn: loli # cdnjs.loli.net 的 FontAwesome，替代 use.fontawesome.comloli
+

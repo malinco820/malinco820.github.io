@@ -13,10 +13,6 @@ date: 2026-12-30 11:30:00
 - **学习记录**：正在学的东西、读书笔记与思考；
 - **生活随笔**：偶尔的碎碎念，和代码无关的那些时刻。
 
-## 关于这个博客
-
-本站使用 [Hexo](https://hexo.io/zh-cn/) 生成静态页面，主题是 [Icarus](https://ppoffice.github.io/hexo-theme-icarus/)，托管在 [GitHub Pages](https://pages.github.com/) 上。
-
 如果你对文章有任何想法，欢迎通过下面的方式找到我。
 
 ## 联系我

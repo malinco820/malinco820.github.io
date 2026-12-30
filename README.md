@@ -1,19 +1,21 @@
 # 菀墨 malinco 的博客
 
-个人博客源码，基于 **Hexo 8** + **Redefine 主题**，通过 **GitHub Actions** 自动构建并发布到 **GitHub Pages**。
+个人博客源码，基于 **Hexo 8** + **Icarus 主题**，通过 **GitHub Actions** 自动构建并发布到 **GitHub Pages**。
 
 - 博客地址：<https://malinco820.github.io>
 - 仓库地址：<https://github.com/malinco820/malinco820.github.io>
+- Icarus 主题文档：<https://ppoffice.github.io/hexo-theme-icarus/>
 
 ## 技术栈
 
 | 组成 | 选型 | 说明 |
 | --- | --- | --- |
 | 博客框架 | [Hexo 8](https://hexo.io/zh-cn/) | 静态站点生成器 |
-| 主题 | [Redefine 2.9](https://redefine.ohevan.com) | 通过 npm 安装，不放入 `themes/` 目录 |
-| 站内搜索 | hexo-generator-searchdb | 供 Redefine 导航栏搜索使用 |
+| 主题 | [Icarus 7.0](https://ppoffice.github.io/hexo-theme-icarus/) | 通过 npm 安装，不放入 `themes/` 目录 |
+| 渲染器 | hexo-renderer-inferno / marked / stylus | 依次用于主题 JSX、Markdown、样式编译 |
+| 站内搜索 | Icarus 内置 Insight | 无需额外插件，构建时生成 `content.json` |
 | 部署 | GitHub Actions + GitHub Pages | 推送到 `main` 自动构建发布 |
-| 运行时 | Node.js 22（本地 v22.23.4） | 见 `package.json` |
+| 运行时 | Node.js 20+（本地 v22.23.4） | 见 `package.json` |
 
 ## 目录结构
 
@@ -24,21 +26,22 @@
 ├── source/
 │   ├── _posts/                   # 文章（Markdown）
 │   ├── about/                    # 关于页
-│   ├── categories/               # 分类页
-│   ├── tags/                     # 标签页
+│   ├── 404.md                    # 404 页面（生成 public/404.html）
 │   └── images/                   # 站点图片（头像、favicon 等）
 ├── _config.yml                   # Hexo 站点主配置
-├── _config.redefine.yml          # Redefine 主题个性化配置（只写需要覆盖的项）
+├── _config.icarus.yml            # Icarus 主题配置（外观、导航、侧栏组件、页脚等）
+├── _config.post.yml              # Icarus 文章页配置（对所有文章生效，如 toc）
 ├── package.json                  # 依赖与脚本
 ├── package-lock.json             # 依赖锁文件（勿删除，CI 用 npm ci）
 └── README.md
 ```
 
-> 主题的完整默认配置在 `node_modules/hexo-theme-redefine/_config.yml`，本项目的覆盖项全部写在根目录 `_config.redefine.yml`，Hexo 会自动深度合并。
+> Icarus 的主题配置写在站点根目录的 `_config.icarus.yml`，无需改动 `node_modules` 里的主题文件。
+> 归档、分类、标签的聚合页（`/archives/`、`/categories/`、`/tags/`）由主题自动生成，不需要手动建页面。
 
 ## 本地开发
 
-首次使用先安装依赖（需要 Node.js 20+）：
+首次使用先安装依赖：
 
 ```bash
 npm install
@@ -75,33 +78,33 @@ tags:
   - 标签二
 categories:
   - 分类名
-description: 一句话摘要，会显示在首页列表与 SEO 描述中
+description: 一句话摘要，会用于 SEO 描述
 ---
 ```
 
-正文直接使用 Markdown。文章内引用图片时，把图片放到 `source/images/` 下，然后写 `![描述](/images/图片名.png)`。
+正文直接使用 Markdown。几个小约定：
 
-新建独立页面（例如友链）：
-
-```bash
-npx hexo new page friends
-```
+- 首页默认展示全文，在正文想截断的位置加一行 `<!-- more -->`，首页就只显示前半部分与「阅读更多」；
+- 文章内引用图片时，把图片放到 `source/images/` 下，然后写 `![描述](/images/图片名.png)`；
+- 单篇文章的 front-matter 可覆盖 `_config.post.yml` 的文章页设置，例如 `toc: false`、`cover: /images/xxx.png`、`comments: false`。
 
 ## 修改站点与主题
 
-- 站点标题、副标题、作者、网址、菜单文案等：改 `_config.yml`
-- 主题色、首页横幅、导航栏、侧栏、文章样式、页脚等：改 `_config.redefine.yml`
-- 评论系统默认关闭。想启用时推荐 Giscus（基于 GitHub Discussions）：在仓库开启 Discussions 后，用 <https://giscus.app> 生成配置，填入 `_config.redefine.yml` 的 `comment` 段并把 `enable` 改为 `true`
+- 站点标题、副标题、作者、网址等：改 `_config.yml`
+- 配色模式（light / dark / auto）、logo、导航栏菜单与图标、页脚、文章页样式（代码高亮、阅读时间、版权协议、过期提示）、侧栏组件、插件开关、CDN 源：改 `_config.icarus.yml`
+- 文章页通用设置（目录等）：改 `_config.post.yml`
+- 配置项含义与可选取值：参考 Icarus 官方文档 <https://ppoffice.github.io/hexo-theme-icarus/>，字段定义见 `node_modules/hexo-theme-icarus/include/schema/`
+- 评论默认关闭。想启用时推荐 Giscus（基于 GitHub Discussions）：开启仓库 Discussions 后到 <https://giscus.app> 获取 `repoId` 与 `categoryId`，填入 `_config.icarus.yml` 中被注释的 `comment` 段即可
 
 ## 部署
 
 ### 自动部署（当前方案）
 
 1. 本地提交并推送到 `main` 分支
-2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**（首次需要手动选一次）
-3. 之后每次 `git push` 到 `main`，Actions 会自动执行 `npm ci` → `hexo generate` → 部署，约 1~2 分钟生效
+2. 仓库 **Settings → Pages → Build and deployment → Source** 已设置为 **GitHub Actions**
+3. 每次 `git push` 到 `main`，Actions 自动执行 `npm ci` → `hexo generate` → 部署，约 1~2 分钟生效
 
-工作流文件：`.github/workflows/pages.yml`。可在仓库 **Actions** 页查看每次构建日志。
+工作流文件：`.github/workflows/pages.yml`，构建日志见仓库 **Actions** 页。
 
 ### 手动触发
 
@@ -125,7 +128,7 @@ npx hexo new page friends
 
 ### 2. 依赖安装慢？
 
-项目默认使用 npm 镜像源即可，例如：
+可使用国内镜像源安装：
 
 ```bash
 npm install --registry=https://registry.npmmirror.com
@@ -136,3 +139,7 @@ npm install --registry=https://registry.npmmirror.com
 ### 3. 改了主题配置不生效？
 
 先执行 `npm run clean` 再 `npm run build`；本地预览记得重启 `npm run server`。
+
+### 4. 页面里的图标没显示？
+
+Icarus 使用 Font Awesome 图标类名（如 `fab fa-github`、`fas fa-envelope`），确认写的是 `fa-` 前缀的类名即可；如果 CDN 访问不稳定，可在 `_config.icarus.yml` 的 `providers` 中切换 `cdn` / `iconcdn` 来源。

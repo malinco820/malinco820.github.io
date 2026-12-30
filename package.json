@@ -2,7 +2,7 @@
   "name": "malinco820-blog",
   "version": "1.0.0",
   "private": true,
-  "description": "菀墨 malinco 的个人博客 —— Hexo + Redefine + GitHub Pages",
+  "description": "菀墨 malinco 的个人博客 —— Hexo + Icarus + GitHub Pages",
   "scripts": {
     "clean": "hexo clean",
     "build": "hexo generate",
@@ -19,13 +19,11 @@
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
     "hexo-generator-index": "^4.0.0",
-    "hexo-generator-searchdb": "^1.5.0",
     "hexo-generator-tag": "^2.0.0",
-    "hexo-pagination": "^4.0.0",
-    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-inferno": "^1.0.2",
     "hexo-renderer-marked": "^7.0.1",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-redefine": "^2.9.0"
+    "hexo-theme-icarus": "^7.0.1"
   }
 }

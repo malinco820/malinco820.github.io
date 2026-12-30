@@ -1,0 +1,231 @@
+# ============================================================
+# Icarus 主题配置（hexo-theme-icarus 7.0.1）
+# 文档：https://ppoffice.github.io/hexo-theme-icarus/
+# 完整可选项见 Icarus 默认配置模板：node_modules/hexo-theme-icarus/include/schema/config.json
+# ============================================================
+
+version: 7.0.0
+
+# 主题变体：default（经典 Icarus） / cyberpunk / m3e
+variant: default
+# 配色模式：light / dark / auto（跟随系统，可在导航栏切换）
+appearance: auto
+
+# ---------- 品牌标识 ----------
+logo: /images/avatar.svg
+logo_dark: /images/avatar.svg
+
+head:
+  favicon: /images/favicon.svg
+  manifest:
+    name: null
+    short_name: null
+    start_url: null
+    theme_color: null
+    background_color: null
+    display: standalone
+    icons:
+      - src: ''
+        sizes: ''
+        type: null
+  open_graph:
+    title: null
+    type: null
+    url: null
+    image: null
+    site_name: null
+    author: null
+    description: null
+    twitter_card: null
+    twitter_id: null
+    twitter_site: null
+    google_plus: null
+    fb_admins: null
+    fb_app_id: null
+  structured_data:
+    title: null
+    description: null
+    url: null
+    author: null
+    publisher: null
+    publisher_logo: null
+    image: null
+  meta: []
+  rss: null
+
+# ---------- 导航栏 ----------
+navbar:
+  sticky: true
+  menu:
+    Home: /
+    Archives: /archives/
+    Categories: /categories/
+    Tags: /tags/
+    About: /about/
+  links:
+    GitHub:
+      icon: fab fa-github
+      url: https://github.com/malinco820
+
+# ---------- 页脚 ----------
+# 左侧第一行由主题固定输出「© 年份 作者 Powered by Hexo & Icarus」，
+# 这里的 copyright 会作为第二行显示，适合放一句个人签名或备案号
+footer:
+  copyright: 用 Hexo 与 Icarus 搭建，慢慢写，慢慢记。
+  links:
+    GitHub:
+      icon: fab fa-github
+      url: https://github.com/malinco820
+    Email:
+      icon: fas fa-envelope
+      url: mailto:minzm0820@163.com
+    CC BY-NC-SA 4.0:
+      icon: fab fa-creative-commons
+      url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+# ---------- 文章 ----------
+article:
+  highlight:
+    theme: atom-one-light
+    dark_theme: atom-one-dark
+    clipboard: true
+    fold: unfolded
+    fold_preview: 0
+  readtime: true
+  update_time: true
+  outdated_notice:
+    enable: true
+    days: 365
+  licenses:
+    Creative Commons:
+      icon: fab fa-creative-commons
+      url: https://creativecommons.org/
+    Attribution:
+      icon: fab fa-creative-commons-by
+      url: https://creativecommons.org/licenses/by/4.0/
+    Noncommercial:
+      icon: fab fa-creative-commons-nc
+      url: https://creativecommons.org/licenses/by-nc/4.0/
+
+# ---------- 站内搜索（Icarus 内置 Insight，无需额外插件） ----------
+search:
+  type: insight
+  index_pages: true
+
+# ---------- 评论 ----------
+# 默认不写 comment 配置项，即不显示评论区。
+# 后续如需评论，推荐 Giscus（基于 GitHub Discussions，无需自建服务）：
+# 1. 在仓库 Settings -> General -> Features 开启 Discussions，并新建/确认一个分类（如 Announcements）
+# 2. 打开 https://giscus.app 填入仓库与分类，获取 repoId 与 categoryId
+# 3. 取消下面注释并填入对应值：
+# comment:
+#   type: giscus
+#   repo: malinco820/malinco820.github.io
+#   repoId: <在 giscus.app 获取>
+#   category: Announcements
+#   categoryId: <在 giscus.app 获取>
+#   mapping: pathname
+#   strict: false
+#   reactionsEnabled: true
+#   emitMetadata: false
+#   inputPosition: top
+#   theme: noborder_light
+#   darkTheme: noborder_dark
+#   lang: zh-CN
+#   lazy: true
+
+# ---------- 侧边栏 ----------
+sidebar:
+  left:
+    sticky: false
+  right:
+    sticky: true
+
+# ---------- 小组件 ----------
+widgets:
+  - position: left
+    type: profile
+    author: 菀墨 malinco
+    author_title: 写代码，也写生活。
+    location: 中国
+    avatar: /images/avatar.svg
+    avatar_rounded: true
+    gravatar: null
+    follow_link: https://github.com/malinco820
+    social_links:
+      GitHub:
+        icon: fab fa-github
+        url: https://github.com/malinco820
+      Email:
+        icon: fas fa-envelope
+        url: mailto:minzm0820@163.com
+  - position: left
+    type: links
+    links:
+      Hexo: https://hexo.io/zh-cn/
+      Icarus 主题: https://ppoffice.github.io/hexo-theme-icarus/
+      GitHub Pages: https://pages.github.com/
+  - position: left
+    type: categories
+    amount: null
+    order_by: null
+    order: null
+    depth: null
+    show_current: null
+    show_count: true
+  - position: left
+    type: tags
+    order_by: name
+    amount: null
+    show_count: true
+  - position: right
+    type: toc
+    index: true
+    collapsed: false
+    depth: 3
+
+# ---------- 功能插件 ----------
+plugins:
+  animejs: true
+  back_to_top: true
+  baidu_analytics:
+    tracking_id: null
+  bing_webmaster:
+    tracking_id: null
+  busuanzi: false
+  cnzz:
+    id: null
+    web_id: null
+  # 未启用任何追踪统计，无需 Cookie 提示弹窗（如以后接入统计，可在此添加 cookie_consent 配置）
+  gallery: true
+  google_analytics:
+    tracking_id: null
+  hotjar:
+    site_id: null
+  katex: false
+  mathjax: false
+  matomo:
+    url: null
+    site_id: null
+    disable_cookies: false
+  outdated_browser: false
+  pjax: true
+  prefetch: false
+  progressbar: true
+  statcounter:
+    project: null
+    security: null
+  twitter_conversion_tracking:
+    pixel_id: null
+  umami:
+    website_id: null
+    script_url: https://cloud.umami.is/script.js
+    domains: null
+  waline_pageview: false
+
+# ---------- 资源提供方 ----------
+providers:
+  cdn: jsdelivr
+  cdn_overrides: {}
+  fontcdn: google
+  iconcdn: fontawesome

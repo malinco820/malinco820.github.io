@@ -1,14 +1,14 @@
 # ============================================================
 # Hexo 站点主配置
 # 文档：https://hexo.io/zh-cn/docs/configuration
-# 主题（Redefine）的个性化配置见同目录 _config.redefine.yml
+# 主题（Icarus）的个性化配置见同目录 _config.icarus.yml
 # ============================================================
 
 # ---------- 站点信息 ----------
 title: 菀墨 malinco
 subtitle: 记录代码与生活的角落
 description: 菀墨 malinco 的个人博客，记录技术、学习与生活。
-keywords: 菀墨, malinco, 博客, Hexo, Redefine
+keywords: 菀墨, malinco, 博客, Hexo, Icarus
 author: malinco
 language: zh-CN
 timezone: Asia/Shanghai
@@ -67,14 +67,7 @@ per_page: 10
 pagination_dir: page
 
 # ---------- 扩展 ----------
-theme: redefine
-
-# 站内搜索（hexo-generator-searchdb，供 Redefine 导航栏搜索使用）
-search:
-  path: search.xml
-  field: post
-  content: true
-  format: html
+theme: icarus
 
 # ---------- 部署 ----------
 # 本项目通过 GitHub Actions（.github/workflows/pages.yml）自动构建并发布到 GitHub Pages，

@@ -1,0 +1,3 @@
+# 文章（post）页面级配置：对所有文章生效，可被单篇文章的 front-matter 覆盖
+# 文档：https://ppoffice.github.io/hexo-theme-icarus/Configuration/icarus用户指南-主题配置/
+toc: true

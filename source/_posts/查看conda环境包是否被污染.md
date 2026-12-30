@@ -7,13 +7,15 @@ categories:
 tags: []
 ---
 
-# 检查环境健康状况
+## 检查环境健康状况
+
 `conda doctor`
 
-# 查看变更历史（重要！）
+## 查看变更历史（重要！）
+
 `conda list --revisions`
 
-# 示例输出：
+## 示例输出：
 
 <details>
 <summary>点击查看代码</summary>
@@ -23,6 +25,7 @@ tags: []
 #   +numpy-1.21.0
 #   -pandas-1.3.0 (冲突)
 ```
+
 </details>
 
 <!-- more -->

@@ -58,11 +58,11 @@ head:
 navbar:
   sticky: true
   menu:
-    Home: /
-    Archives: /archives/
-    Categories: /categories/
-    Tags: /tags/
-    About: /about/
+    主页: /
+    归档: /archives/
+    分类: /categories/
+    标签: /tags/
+    关于我的: /about/
   links:
     GitHub:
       icon: fab fa-github
